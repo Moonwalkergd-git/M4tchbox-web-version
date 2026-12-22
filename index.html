@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M4TCHB0X</title><link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css">
+<canvas id="c"></canvas>
+<header id="hud" hidden></header><nav id="bar" hidden></nav><p id="toast" role="status"></p>
+<main id="menu"><h1>M4TCHB0X</h1>
+<input id="name" maxlength="12" placeholder="Your name" aria-label="Your name">
+<button id="create">Create room</button>
+<div><input id="code" maxlength="6" placeholder="Room code" aria-label="Room code"><button id="join">Join room</button></div>
+<details><summary>How to play</summary><p>Four players: a Spark, a Medic and two Civilians. The Spark marks one player, who drops out when the action phase ends unless the Medic protected them. Vote the Spark out. If the Spark survives the final vote, the Spark wins.</p><p>Move with WASD or arrows. E uses your role ability on a player beside you. F fires your one arrow to reveal a name. Q swaps places (Spark). 1 to 6 place a sign.</p></details>
+<details><summary>Settings</summary><label>Sound volume <input id="vol" type="range" min="0" max="1" step="0.1"></label></details>
+<small>v0.1</small></main>
+<section id="panel" hidden></section>
+<script src="config.js"></script><script src="js/map.js"></script><script src="js/game.js"></script></html>
